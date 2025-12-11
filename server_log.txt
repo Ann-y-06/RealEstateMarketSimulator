@@ -1,0 +1,47 @@
+[2025-12-10 21:56:09] System loaded. Total deals: 0
+[2025-12-10 21:56:09] SERVER STARTED. Waiting for connections on port 8080
+[2025-12-10 22:00:28] System loaded. Total deals: 42
+[2025-12-10 22:00:28] SERVER STARTED. Waiting for connections on port 8080
+[2025-12-10 22:01:31] Data sorted ASC
+[2025-12-10 22:01:36] Data sorted DESC
+[2025-12-10 22:01:50] Data sorted ASC
+[2025-12-10 22:02:38] Data sorted ASC
+[2025-12-10 22:02:45] Deal deleted. ID: 42
+[2025-12-10 22:02:45] Data sorted ASC
+[2025-12-10 22:02:48] Analytics requested.
+[2025-12-10 22:03:03] Data sorted ASC
+[2025-12-10 22:06:33] System loaded. Total deals: 41
+[2025-12-10 22:06:33] SERVER STARTED. Waiting for connections on port 8080
+[2025-12-10 22:07:26] Data sorted ASC
+[2025-12-10 22:07:28] Data sorted ASC
+[2025-12-10 22:10:42] Data sorted ASC
+[2025-12-10 22:10:45] Data sorted DESC
+[2025-12-10 22:10:49] Data sorted ASC
+[2025-12-10 22:19:50] Data sorted DESC
+[2025-12-10 22:19:51] Data sorted DESC
+[2025-12-10 22:19:58] Data sorted ASC
+[2025-12-10 22:20:01] Data sorted DESC
+[2025-12-10 22:23:15] Data sorted ASC
+[2025-12-10 22:23:52] Analytics requested.
+[2025-12-10 22:24:10] Deal deleted. ID: 34
+[2025-12-10 22:26:10] System loaded. Total deals: 80
+[2025-12-10 22:26:10] SERVER STARTED. Waiting for connections on port 8080
+[2025-12-10 22:26:28] Analytics requested.
+[2025-12-10 22:26:38] Data sorted DESC
+[2025-12-10 22:26:42] Data sorted ASC
+[2025-12-11 10:37:13] System loaded. Total deals: 80
+[2025-12-11 10:37:13] SERVER STARTED. Waiting for connections on port 8080
+[2025-12-11 10:38:21] Analytics requested.
+[2025-12-11 10:39:49] New deal added. ID: 81
+[2025-12-11 10:40:10] Deal deleted. ID: 81
+[2025-12-11 10:40:42] Data sorted ASC
+[2025-12-11 10:40:45] Data sorted DESC
+[2025-12-11 14:24:52] System loaded. Total deals: 80
+[2025-12-11 14:24:52] SERVER STARTED. Waiting for connections on port 8080
+[2025-12-11 14:26:32] Analytics requested.
+[2025-12-11 18:51:38] System loaded. Total deals: 80
+[2025-12-11 18:51:38] SERVER STARTED. Waiting for connections on port 8080
+[2025-12-11 18:58:16] New deal added. ID: 81
+[2025-12-11 19:13:03] System loaded. Total deals: 81
+[2025-12-11 19:13:03] SERVER STARTED. Waiting for connections on port 8080
+[2025-12-11 19:13:17] Data sorted ASC
